@@ -1,0 +1,9 @@
+id\ac\uniska\pbo2\penjualanhewan\dao\HewanDAO.class
+id\ac\uniska\pbo2\penjualanhewan\view\TransaksiFrame.class
+id\ac\uniska\pbo2\penjualanhewan\Main.class
+id\ac\uniska\pbo2\penjualanhewan\model\Hewan.class
+id\ac\uniska\pbo2\penjualanhewan\view\MainFrame.class
+id\ac\uniska\pbo2\penjualanhewan\koneksi\Koneksi.class
+id\ac\uniska\pbo2\penjualanhewan\model\Transaksi.class
+id\ac\uniska\pbo2\penjualanhewan\dao\TransaksiDAO.class
+id\ac\uniska\pbo2\penjualanhewan\view\HewanFrame.class
